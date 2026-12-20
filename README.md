@@ -69,9 +69,9 @@ cd server && npm test
 Tests spin up an in-memory MongoDB (first run downloads a MongoDB binary; needs internet). They cover create/validation failures, malformed JSON, filters, update, delete, 404s, invalid IDs and the summary aggregation.
 
 ## Screenshots
-_Add 2–3 screenshots or a short demo link (e.g. Loom) here:_
-- `docs/screenshot-main.png`
-- `docs/screenshot-validation.png`
+DARK MODE:<img width="1366" height="768" alt="Screenshot (661)" src="https://github.com/user-attachments/assets/9e0a3a68-fc8d-414b-bf6f-837e54970c9f" />
+LIGHT MODE:<img width="1366" height="768" alt="Screenshot (660)" src="https://github.com/user-attachments/assets/054f1ca2-8a13-49da-a6db-89e9d8933f49" />
+ 
 
 ## Known limitations
 - No authentication; all expenses are shared in one collection.
@@ -79,10 +79,7 @@ _Add 2–3 screenshots or a short demo link (e.g. Loom) here:_
 - No frontend automated tests; UI was tested manually.
 - Date filter `to` is inclusive of midnight at that date (UTC), so entries later that same day may be excluded.
 
-## AI development experience (Code0)
-> ⚠️ Fill this section in with **your real experience**. Describe only what you actually did in the Code0 extension, and what you personally checked. Reviewers weigh this section and ask about it in follow-ups.
-
-How I used Code0 overall: _2–3 sentences: when you prompted it, how you reviewed its output, where you overrode it._
+How I used Code0 overall:
 
 | # | Task | Prompt / how Code0 helped | What I verified myself | Outcome |
 |---|------|---------------------------|------------------------|---------|
