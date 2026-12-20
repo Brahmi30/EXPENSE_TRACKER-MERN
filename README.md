@@ -1,3 +1,7 @@
+
+
+
+
 # 💸 Expense Tracker (MERN)
 
 A small full-stack app for logging personal expenses, filtering them, and seeing where the money goes.
